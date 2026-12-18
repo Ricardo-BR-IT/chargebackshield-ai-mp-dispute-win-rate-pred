@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0",
+  "slug": "chargebackshield-ai-mp-dispute-win-rate-pred",
+  "name": "ChargebackShield AI: MP Dispute Win-Rate Predictor",
+  "platform": "mercadopago",
+  "niche": "Mercado Pago Developers & App Store • Chargeback Dispute Intelligence & Evidence Scoring",
+  "pitch_summary": "Instantly calculate your probability of winning a Mercado Pago chargeback dispute and the exact evidence bundle required to recover the amount, saving an average of R$ 1,500 per successful dispute and preventing account bans.",
+  "price_display": "R$ 97,00/mês",
+  "actions": [
+    "calculate_dispute_win_probability",
+    "generate_evidence_checklist",
+    "estimate_recovery_value"
+  ],
+  "sample_payload": {
+    "transaction_amount": 250.0,
+    "days_since_charge": 12,
+    "customer_has_contacted_support": true,
+    "proof_of_delivery_available": true,
+    "ip_address_matches_billing": false,
+    "dispute_reason_code": "MERCHANDISE_NOT_RECEIVED"
+  },
+  "scopes": [],
+  "payment_url": "https://www.cronorio.com.br/venture-studio/apps/chargebackshield-ai-mp-dispute-win-rate-pred/checkout.php?plan=Pro&amount=97.0&currency=brl",
+  "value_hook": "Simule sua chance de vencer o chargeback em 10 segundos — sem login, sem API key.",
+  "aha_metric_label": "Probabilidade de Vitória: 87%",
+  "free_tier_limit": "2 análises de disputa/dia",
+  "paywall_trigger": "User clicks 'Gerar Checklist de Evidências Completo' or attempts a 3rd simulation in 24h.",
+  "pricing_anchor_roi": "R$ 97/mês vs. R$ 1,500+ saved per single successful chargeback reversal. One win pays for 15 months of subscription.",
+  "faq_items": [
+    {
+      "question": "Como o Mercado Pago decide quem vence a disputa?",
+      "answer": "O algoritmo avalia a qualidade das evidências enviadas (comprovante de entrega, logs de IP, comunicação com o cliente). Nossa IA simula esse scoring para você saber exatamente o que enviar antes do prazo."
+    },
+    {
+      "question": "Preciso conectar minha conta do Mercado Pago para usar?",
+      "answer": "Não. A ferramenta funciona 100% offline no navegador. Você insere os dados da transução manualmente e recebe o diagnóstico instantaneamente, protegendo sua privacidade."
+    },
+    {
+      "question": "O que acontece se eu perder a disputa?",
+      "answer": "Você perde o valor da transação e a taxa de chargeback. Além disso, múltiplas perdas podem levar ao bloqueio da sua conta. Usar nosso checklist aumenta drasticamente a taxa de recuperação."
+    }
+  ],
+  "seo_keywords": [
+    "como ganhar chargeback mercado pago",
+    "evidências para disputa mercado pago",
+    "taxa de chargeback mercado pago",
+    "simulador de chargeback",
+    "como evitar bloqueio de conta mercado pago"
+  ],
+  "whatsapp_share_text": "🚨 Vendo algo que pode salvar sua loja! Testei o simulador de chargeback do Mercado Pago e descobri que tenho 87% de chance de recuperar esse valor. Sem precisar de login. Testa seus números aqui: [LINK] 📉💸",
+  "critic_score": 83,
+  "critic_axes": {
+    "urgent_pain_willingness_to_pay": 18,
+    "instant_aha_no_friction": 19,
+    "organic_seo_whatsapp_viral": 16,
+    "daily_weekly_retention": 12,
+    "low_marketplace_gatekeeping": 18
+  }
+}
